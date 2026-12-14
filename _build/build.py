@@ -128,7 +128,7 @@ def home():
     mosaic = ''.join(f'<a href="{url(T[i])}" title="{e(T[i]["t"])}"><img src="{img(T[i], True)}" alt="{e(T[i]["t"])}" width="640" height="360"></a>' for i in MOSAIC)
     nprompts = sum(len(t['prompts']) for t in TASKS)
     intro = f'''<section class="intro pad" id="how"><div class="intro-in"><div>
-<h1>AI can help with so much of everyday life. Here are the shortcuts.</h1>
+<h1>Navigate everyday life with AI &amp; Tech. Here are the shortcuts.</h1>
 <p class="lead">Free, simple help for {len(TASKS)} everyday tasks. Every task gives you ready-made AI prompts and a checklist, all in one place.</p>
 <ul class="how"><li><b>Pick a task</b><span>Browse the rows below or search for what you want to get done.</span></li><li><b>Copy the prompt</b><span>Fill in the orange boxes, then paste it into ChatGPT, Gemini or any AI.</span></li><li><b>Check it off</b><span>Follow the checklist until the job is done.</span></li></ul>
 <p class="why">Life keeps getting more complicated. You don't have to figure it out alone. <b>You drive. AI navigates.</b></p></div>
