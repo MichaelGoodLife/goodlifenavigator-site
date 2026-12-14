@@ -1,0 +1,1383 @@
+{
+ "cats": [
+  {
+   "id": "ai",
+   "name": "AI & Tech",
+   "lead": "Start here. Pick a free AI tool, set it up safely and learn to ask good questions. Then use it to stop scams and stay safe online."
+  },
+  {
+   "id": "money",
+   "name": "Money",
+   "lead": "Lower your bills, find benefits you may be missing, compare Medicare options and find flexible work, with AI doing the legwork."
+  },
+  {
+   "id": "home",
+   "name": "Home",
+   "lead": "Decide where to live, make your home safer and easier, find reliable help and clear out the clutter."
+  },
+  {
+   "id": "safety",
+   "name": "Safety",
+   "lead": "Get ready for storms and emergencies and make your home more secure. Plus the scam checks everyone should know."
+  },
+  {
+   "id": "legacy",
+   "name": "Legacy",
+   "lead": "Explore wills and trusts, write down your wishes, organize your documents and save your family stories."
+  },
+  {
+   "id": "health",
+   "name": "Health",
+   "lead": "Get ready for doctor visits, keep track of medications, eat well, move more, and protect your brain and hearing."
+  },
+  {
+   "id": "travel",
+   "name": "Travel & Fun",
+   "lead": "Plan an affordable trip and find interesting things to do close to home."
+  },
+  {
+   "id": "purpose",
+   "name": "Purpose & Connection",
+   "lead": "Find meaning, build a gratitude habit, stay close to family and find your people."
+  }
+ ],
+ "tasks": [
+  {
+   "id": "ch1",
+   "n": 1,
+   "cat": "ai",
+   "t": "Choose an AI tool",
+   "job": "Pick an AI tool, decide between the free and paid versions, and set up an account safely.",
+   "check": [
+    "I've picked an AI tool and downloaded the official app",
+    "I've made the text bigger and tried talking out loud",
+    "I've turned off the setting that trains the AI on my chats",
+    "I've decided on free or paid, for now"
+   ],
+   "more": false,
+   "tips": [],
+   "dyk": "",
+   "prompts": [
+    {
+     "name": "Make the AI easier to use",
+     "text": "I'm new to [ChatGPT or Gemini] on my [iPhone, computer, etc.]. Walk me through, one step at a time, how to set up AI, how to make the text bigger, and how to turn off the setting that lets my chats be used to train the AI. Wait for me to say \"done\" before each next step."
+    },
+    {
+     "name": "Decide on free or paid",
+     "text": "I use AI for [the jobs I want help with]. I'm using the free version. In simple language, tell me what the paid version would give me that I would actually use, how much it costs each month, and how to cancel. Should someone like me upgrade now, or wait?"
+    }
+   ],
+   "slug": "choose-an-ai-tool"
+  },
+  {
+   "id": "ch2",
+   "n": 2,
+   "cat": "ai",
+   "t": "Understand what AI can and cannot do",
+   "job": "Learn what an AI assistant is good at, where it goes wrong, and how to use it with confidence.",
+   "check": [
+    "I know three things AI does well",
+    "I double-check anything important AI tells me",
+    "I never type passwords or account numbers into AI"
+   ],
+   "more": false,
+   "tips": [],
+   "dyk": "",
+   "prompts": [
+    {
+     "name": "Test AI on something you know",
+     "text": "I know a lot about [a topic you know well]. Tell me five facts about it. I'll check how accurate you are."
+    },
+    {
+     "name": "Ask it to show its work",
+     "text": "How sure are you about [fact or detail]? Give me a link to a trusted source so I can verify it."
+    }
+   ],
+   "slug": "understand-what-ai-can-and-cannot-do"
+  },
+  {
+   "id": "ch3",
+   "n": 3,
+   "cat": "ai",
+   "t": "Create better AI prompts",
+   "job": "Learn to ask AI for exactly what you need, and get the most useful and accurate answers.",
+   "check": [
+    "I've told AI who I am and what I need",
+    "I've asked a follow-up to get a better answer",
+    "I've saved a prompt that worked well for me"
+   ],
+   "more": false,
+   "tips": [],
+   "dyk": "",
+   "prompts": [
+    {
+     "name": "Build a better prompt together with AI",
+     "text": "I want help with [some task or job]. Before you answer, ask me up to five simple questions, one at a time, about my situation. Then give me your answer in simple language, in a short list I can follow."
+    }
+   ],
+   "slug": "create-better-ai-prompts"
+  },
+  {
+   "id": "ch4",
+   "n": 4,
+   "cat": "ai",
+   "t": "Use AI to compare my options",
+   "job": "Lay out my choices side by side so I can make a decision that I feel good about.",
+   "check": [
+    "I have a side-by-side comparison table of my options",
+    "I've answered the questions I hadn't thought of",
+    "I've made my choice, or know what I still need to find out"
+   ],
+   "more": false,
+   "tips": [
+    "AI can build a side-by-side comparison table in seconds, using what matters most to you, not just price.",
+    "It can point out options you haven't considered, and questions you haven't asked.",
+    "But watch out: AI may sometimes use old prices or details. Anything with money attached should get checked with the seller or a trusted source."
+   ],
+   "dyk": "",
+   "prompts": [
+    {
+     "name": "Compare my options",
+     "text": "I'm trying to decide [my decision]. My options are [option A], [option B], and [option C, if applicable]. What matters most to me is [cost, ease, safety, time, or something else]. My budget is about [amount]. If anything important is missing, ask me about it, one question at a time. Then make a simple table comparing my options on the things that matter to me, and tell me which one fits my priorities best and why. Use simple language."
+    },
+    {
+     "name": "Find what I’m missing",
+     "text": "Before I decide, what are three questions I haven't thought to ask about this choice? And is there an option I haven't considered that people in my situation often choose?"
+    },
+    {
+     "name": "Test my choice",
+     "text": "I'm leaning toward [my preferred option]. Play devil's advocate: what's the strongest reason I might regret it? Then tell me what I could do to reduce that risk."
+    }
+   ],
+   "slug": "use-ai-to-compare-my-options"
+  },
+  {
+   "id": "ch5",
+   "n": 5,
+   "cat": "ai",
+   "t": "Use AI to prepare for an important conversation",
+   "job": "Get ready for a conversation that matters, so you say what you mean and get what you need.",
+   "check": [
+    "I know my goal for the conversation, and my three talking points",
+    "I've practiced at least once",
+    "I have my cheat sheet ready"
+   ],
+   "more": false,
+   "tips": [
+    "AI can help you plan an opening line, your main points, and a clear next step.",
+    "It can play the other person so you can rehearse, including some pushback.",
+    "Many AI apps have a voice mode, so you can practice out loud, like a real conversation."
+   ],
+   "dyk": "",
+   "prompts": [
+    {
+     "name": "Plan what to say",
+     "text": "I need to have a conversation with [who] about [topic]. What I want to come away with is [my goal]. I'm worried that [my worry]. If you need more details, ask me one question at a time. Then help me plan it: give me a calm way to open the conversation, the three most important points to make, and a way to close that ends with a clear next step. Use simple, warm language."
+    },
+    {
+     "name": "Practice the conversation",
+     "text": "Now let's practice. You play [who], and respond the way they realistically might, including some pushback. I'll go first. After five exchanges, stop and tell me what I did well and one thing to try differently."
+    },
+    {
+     "name": "Make a cheat sheet",
+     "text": "Make me a short cheat sheet for this conversation, in large, easy-to-read type I can print or keep on my phone: my opening line, my three points, two questions to ask, and what I'll say if things get tense."
+    }
+   ],
+   "slug": "use-ai-to-prepare-for-an-important-conversation"
+  },
+  {
+   "id": "ch6",
+   "n": 6,
+   "cat": "ai",
+   "t": "Solve a common technology problem",
+   "job": "Get a phone, computer, TV or app working again",
+   "check": [
+    "I described my problem to AI and followed the steps",
+    "I know how to take a screenshot on my device"
+   ],
+   "more": false,
+   "tips": [
+    "The more specific you are, the better the help. Provide more details on the type of device, the app, and exactly what happens, like \"The screen goes black when I open Facebook.\"",
+    "Ask for one step at a time. It's much easier than following a long list all at once.",
+    "If you're stuck, a photo or screenshot of the error message often gets you a faster answer than describing it."
+   ],
+   "dyk": "",
+   "prompts": [
+    {
+     "name": "Fix a tech problem, step by step",
+     "text": "I'm having a problem with my [device]. When I [what I'm doing], [what goes wrong]. It started [when]. Walk me through how to fix it, one step at a time, in simple language. Wait for me to say \"done\" or \"that didn't work\" before giving me the next step."
+    },
+    {
+     "name": "Get help with an error message",
+     "text": "I'm attaching a picture of an error message on my [device]. In simple language, tell me what it means, whether it's safe to ignore, and how to fix it, one step at a time.\n+ Attach a photo or screenshot"
+    }
+   ],
+   "slug": "solve-a-common-technology-problem"
+  },
+  {
+   "id": "ch7",
+   "n": 7,
+   "cat": "ai",
+   "t": "Prevent online scams",
+   "job": "Spot a scam before it costs you, check anything suspicious with AI, and know exactly what to do if a scammer gets through.",
+   "check": [
+    "I know the red flags and the five habits",
+    "I've checked a suspicious message with AI",
+    "My family has a code word",
+    "I know who to call if a scammer gets through"
+   ],
+   "more": false,
+   "tips": [
+    "Imposters: someone pretending to be from the government, Medicare, your bank, Amazon, a utility company or tech support. Imposter scams were the most commonly reported type of fraud to the FTC in 2025.",
+    "Fake bills and alerts: texts about an unpaid toll, a package that can't be delivered, or a suspicious charge on your account, with a link to \"fix it.\"",
+    "Family emergency: a call or message that a grandchild or other relative is in trouble and needs money right away. Scammers can now use AI to copy a loved one's voice from a short video online."
+   ],
+   "dyk": "Most scammers are overseas. The United Nations estimates that over 300,000 people are working in industrial-scale scam compounds across Cambodia, Laos, and Myanmar alone. Many of these individuals are victims of human trafficking who are coerced, trapped, or forced to work under duress.",
+   "prompts": [
+    {
+     "name": "Check a suspicious message",
+     "text": "I received this message and I'm not sure if it's real: \"[paste the message, or attach a screenshot]\". It claims to be from [who]. Does this look like a scam? Tell me which warning signs you see, in simple language, and what I should do next."
+    },
+    {
+     "name": "Check a phone call",
+     "text": "I just got a phone call from someone who said they were from [who]. They told me [what they said] and asked me to [what they wanted]. Does this sound like a scam? What are the warning signs, and how can I check whether it was real without calling them back? [include the phone number if you have it]"
+    },
+    {
+     "name": "Practice saying no to a scammer",
+     "text": "Help me practice handling a scam call. Pretend to be a scammer running a [type of scam], and use the pressure tricks real scammers use. I'll practice pausing, asking questions and hanging up. After a few exchanges, stop and tell me what I did well and what to do differently."
+    },
+    {
+     "name": "Make a family scam plan",
+     "text": "Help me create a simple scam safety plan for my family. Include how to pick a family code word, what to do if one of us gets an urgent call asking for money, and three rules everyone agrees to follow. Make it short enough to fit on one page I can print and share."
+    },
+    {
+     "name": "Make a recovery plan",
+     "text": "I think I've been scammed. Here's what happened: [what happened]. I [paid by, or shared] [how]. Give me a simple, step-by-step list of what to do right now, in order of what's most urgent, and who I should call. Keep it calm and simple."
+    }
+   ],
+   "slug": "prevent-online-scams"
+  },
+  {
+   "id": "ch8",
+   "n": 8,
+   "cat": "ai",
+   "t": "Create my online safety checklist",
+   "job": "Turn on the security and privacy settings that protect you on the phones, computers and apps you use most.",
+   "check": [
+    "Turn on automatic updates for your phone, computer and apps. Updates fix security holes that scammers use.",
+    "Lock your phone and computer with a PIN, fingerprint or face.",
+    "Use a different password for every important account. Let your phone's built-in password manager create and remember them for you.",
+    "Turn on two-step verification for your email, your bank, Facebook, and your Apple, Google or Microsoft account.",
+    "Make sure the recovery phone number and email on each important account are current.",
+    "Turn on alerts from your bank and credit cards, so you get a text or email for every charge.",
+    "Automatic updates: Settings > General > Software Update > Automatic Updates. Turn everything on.",
+    "Passcode: Settings > Face ID & Passcode (or Touch ID & Passcode). Use at least a 6-digit passcode."
+   ],
+   "more": true,
+   "tips": [
+    "Start with the basics. Updates, strong passwords and two-step verification protect you on every device and app. If you only do one section of this chapter, do that one.",
+    "Take it one device at a time. There's no need to do everything in one sitting. Check off each item as you go."
+   ],
+   "dyk": "",
+   "prompts": [
+    {
+     "name": "Turn on a setting, step by step",
+     "text": "I'm using [my device or app]. Walk me through how to turn on [the setting], one step at a time, in simple language. If the menus look different on my version, tell me what to look for instead. Wait for me to say \"done\" before giving me the next step."
+    },
+    {
+     "name": "Do a security checkup with AI",
+     "text": "Help me do a security and privacy checkup on my [device or app]. Ask me one question at a time about what my settings show, and tell me which ones to change and why. Keep it simple, and don't ask me for any passwords or codes."
+    }
+   ],
+   "slug": "create-my-online-safety-checklist"
+  },
+  {
+   "id": "ch9",
+   "n": 9,
+   "cat": "money",
+   "t": "Reduce my everyday expenses",
+   "job": "Find savings on your regular spending and bills without giving up what you enjoy.",
+   "check": [
+    "Gather the last two months of bank and credit card statements",
+    "List every bill and subscription with its monthly cost (use the \"Find my savings\" prompt)",
+    "Circle anything you didn't use last month",
+    "Pick the three biggest bills to work on first",
+    "Cancel subscriptions you don't use",
+    "Check app store subscriptions on your phone (iPhone: Settings > your name > Subscriptions; Android: Play Store > your profile picture > Payments & subscriptions > Subscriptions)",
+    "Compare your cellphone plan with lower-cost carriers and 55+ plans",
+    "Call your internet provider and ask for their best current price; compare with other offers in your area"
+   ],
+   "more": true,
+   "tips": [],
+   "dyk": "",
+   "prompts": [
+    {
+     "name": "Find my savings",
+     "text": "Here are my monthly bills and subscriptions: [list with rough costs]. Help me find savings. Sort them from biggest to smallest, flag anything I might not need, and suggest how to lower each one. Give me a script to call and ask for a better rate."
+    },
+    {
+     "name": "Pay less for my prescriptions",
+     "text": "I want to pay less for my prescriptions. My ZIP code is [ZIP]. My drug coverage is [plan name, or none]. Here are my medications, with dose, how often I take them, and what I pay now: [list].\n1. For each drug, tell me whether there is a generic or a lower-cost drug that works the same way that I could ask my doctor about.\n2. Tell me whether a 90-day supply or my plan's mail-order pharmacy could cost less.\n3. Explain how to compare my insurance price with cash prices from GoodRx, Mark Cuban Cost Plus Drugs and Amazon Pharmacy, and remind me that discount coupons usually can't be combined with insurance.\n4. Tell me whether I might qualify for Extra Help, a state pharmacy assistance program, or a drug company's patient assistance program, and how to apply for each. If I have a Medicare drug plan, also explain how to join the Medicare Prescription Payment Plan and how it spreads payments out without lowering the total cost.\n5. Give me a short list of questions to ask my pharmacist and my doctor.\nDo not tell me to stop or switch any medicine on my own. Remind me to check prices before I buy, since they change."
+    },
+    {
+     "name": "Cancel a subscription",
+     "text": "I want to cancel [subscription]. Tell me the usual ways to cancel it, what to watch out for, and how to make sure I'm not charged again."
+    }
+   ],
+   "slug": "reduce-my-everyday-expenses"
+  },
+  {
+   "id": "ch10",
+   "n": 10,
+   "cat": "money",
+   "t": "Move from cable to streaming",
+   "job": "Drop cable TV with confidence, keep watching the shows you love, and save money every month.",
+   "check": [
+    "Write down the channels and shows you really watch",
+    "Use the \"Cut the cable cord\" prompt",
+    "Try streaming for a few weeks before canceling cable",
+    "Return the cable box and keep the receipt",
+    "Check which local channels an antenna can get at my address",
+    "Compare internet-only prices from other providers in my area",
+    "Set a monthly reminder to cancel streaming services I'm not using"
+   ],
+   "more": false,
+   "tips": [
+    "You still need internet. Streaming runs on your home internet. Keep your internet service when you drop cable TV, and ask your provider whether your internet price will change. And be sure to compare to other internet providers in your location.",
+    "Free streaming options are better than you think. Tubi, Pluto TV and The Roku Channel are free with ads, and many TVs have free channels built in.",
+    "Local channels can be free. An indoor TV antenna (about $20 to $40, one-time) brings in local news, network shows and some sports in many areas."
+   ],
+   "dyk": "",
+   "prompts": [
+    {
+     "name": "Cut the cable cord with confidence",
+     "text": "I'm thinking about canceling my cable TV, but I'm nervous about it. I pay about [amount] a month to [company] for [TV, internet and/or phone]. The channels and shows I watch most are [list, including local news and sports]. My TV is a [brand], about [age] years old. My ZIP code is [ZIP]. Please be my patient guide. Ask me any questions you need first, one at a time. Then:\n1. Tell me whether cutting cable makes sense for me, and about how much I would save in a year.\n2. Show me a simple table of options that cover my shows, including free services, an antenna for local channels, and paid streaming services, with the monthly cost of each.\n3. Tell me exactly what equipment I need, if any, and what it costs.\n4. Give me simple, numbered steps to set it up on my TV.\n5. Tell me what I might miss, and how to test streaming for a few weeks before I cancel."
+    },
+    {
+     "name": "Set up streaming on my TV",
+     "text": "I want to watch [streaming service] on my [TV brand] TV, which is about [age] years old. I [have a streaming device called ___ / don't have a streaming device]. Walk me through the setup one step at a time, in simple words, starting from turning on the TV. Wait for me to say \"done\" before the next step. If my TV needs a device, tell me which kind to buy and about how much it costs."
+    },
+    {
+     "name": "Plan my streaming rotation",
+     "text": "I want to save money by subscribing to only one or two paid streaming services at a time and switching every month or two. Here is what I want to watch this year: [shows, movies, sports]. My monthly TV budget is about [amount]. Make me a simple month-by-month plan that shows which service to turn on, what to watch while I have it, and when to cancel. Remind me to check current prices and set reminders to cancel."
+    }
+   ],
+   "slug": "move-from-cable-to-streaming"
+  },
+  {
+   "id": "ch11",
+   "n": 11,
+   "cat": "money",
+   "t": "Understand which benefits I may be missing",
+   "job": "Find out which programs you may qualify for, from help with prescriptions to food, utilities and taxes.",
+   "check": [
+    "I have completed a benefits screening",
+    "I have a list of programs to apply for",
+    "I have applied for at least one",
+    "I know my monthly income and expenses",
+    "I have reviewed my Social Security options",
+    "I have a plan to make my money last"
+   ],
+   "more": false,
+   "tips": [
+    "Benefits can help with prescriptions, Medicare costs, food, utilities, property taxes and more.",
+    "Medicare Savings Programs and Extra Help can lower Medicare and prescription costs for people with limited income.",
+    "Your local Area Agency on Aging can help you find and apply for programs, for free."
+   ],
+   "dyk": "",
+   "prompts": [
+    {
+     "name": "Find benefits I may qualify for",
+     "text": "I am [age], live in [state], and my household of [number] has about [amount] a month in income. I need help with [needs]. List the government and nonprofit programs I may qualify for, what each one offers, and where to apply. At the end, remind me to check with each program that I qualify."
+    },
+    {
+     "name": "Get help with an application",
+     "text": "I am applying for [program]. Explain in simple language what it asks for, what documents I should gather, and the common mistakes to avoid. Don't ask me for any ID numbers."
+    },
+    {
+     "name": "Build my monthly money picture",
+     "text": "Help me understand my monthly money picture. My income is about [amounts and sources]. My expenses are about [amounts by category]. I have about [amount] in savings. Make a simple table, show whether I'm spending more or less than I bring in, and suggest three ways to make my money last longer. Use plain language."
+    },
+    {
+     "name": "Prepare for a money conversation",
+     "text": "I am meeting with a financial planner about making my money last. My biggest worry is [worry]. Give me the 10 most important questions to ask, including how they are paid."
+    }
+   ],
+   "slug": "understand-which-benefits-i-may-be-missing"
+  },
+  {
+   "id": "ch12",
+   "n": 12,
+   "cat": "money",
+   "t": "Compare my Medicare options",
+   "job": "Review your Medicare coverage during Open Enrollment, and choose the plan that fits your health, doctors and budget.",
+   "check": [
+    "I have read my Annual Notice of Change",
+    "I have compared plans on the Medicare Plan Finder",
+    "I have talked with SHIP or Medicare if I had questions",
+    "I have made my choice by December 7"
+   ],
+   "more": false,
+   "tips": [
+    "Read your Annual Notice of Change. Your plan mails it each fall. It shows what's changing next year.",
+    "Check three things: your total yearly cost (premiums, deductibles and your share of medical and drug costs), whether your doctors are in the network, and whether your prescriptions are covered.",
+    "Medicare's own Plan Finder is the official tool. Use it at medicare.gov/plan-compare."
+   ],
+   "dyk": "",
+   "prompts": [
+    {
+     "name": "Prepare for my Medicare review",
+     "text": "I have [my current plan type] and live in [state]. I take [number] medications, including [list], and I see [types of doctors]. In simple language, explain what I should compare during Open Enrollment, what changed in my plan according to this notice: [key changes provided in my Annual Notice of Change], and the questions I should ask before switching. Don't recommend a specific company. Provide guidance in very simple language."
+    },
+    {
+     "name": "Understand my options",
+     "text": "I am comparing these Medicare plans: [plan details from Plan Finder]. Make a simple table comparing total yearly cost, doctor network, drug coverage and extra benefits. Then tell me which fits someone who [my priorities, like keeping my doctor or lowest cost], and what I should double-check with SHIP or Medicare before I enroll."
+    }
+   ],
+   "slug": "compare-my-medicare-options"
+  },
+  {
+   "id": "ch13",
+   "n": 13,
+   "cat": "money",
+   "t": "Find flexible work that fits my skills and schedule",
+   "job": "Find part-time or flexible work that uses your experience, fits your life, and pays fairly.",
+   "check": [
+    "Write down why I want to work: extra income, purpose, people, routine, or all of these",
+    "Decide how many hours a week I really want, and what pay I need",
+    "Check how earnings affect my Social Security if I'm under full retirement age (ssa.gov)",
+    "Think about how work affects my taxes, Medicare costs and other benefits",
+    "Picture a good week: how much time for work, family, rest and the things I love",
+    "Use the \"Find work that fits me\" prompt to get 10 job ideas",
+    "Consider part-time, seasonal, remote, consulting and volunteer-to-paid roles",
+    "Think about my hobbies and life skills, not just past job titles"
+   ],
+   "more": true,
+   "tips": [
+    "Decide what you want first: hours, pay, in person or remote, and the kind of work that energizes you.",
+    "Your experience counts, including volunteer work and life skills. AI can help you describe it.",
+    "If you are collecting Social Security before full retirement age, earning above a limit can temporarily reduce your benefits. Check at ssa.gov."
+   ],
+   "dyk": "",
+   "prompts": [
+    {
+     "name": "Find work that fits me",
+     "text": "I am looking for flexible work near [city or ZIP code]. My experience includes [jobs and skills]. I want about [hours] a week, and I enjoy [kinds of work]. Search the web, and then:\n1. Suggest 10 types of jobs that fit me, with typical pay in my area.\n2. For each one, name real local employers or organizations near me that hire for it, with a link to their job page if you can find it.\n3. Give me a short, confident way to describe my experience as a strength.\nRemind me that your list may be missing places or be out of date, so I should confirm openings directly with each employer."
+    },
+    {
+     "name": "Update my resume",
+     "text": "Help me create a short, modern one-page resume for [type of job]. Here is my experience: [list of jobs and accomplishments, if you are not uploading it in a resume file]. Focus on the last 10 to 15 years and my most relevant skills, and leave out dates that aren't needed."
+    }
+   ],
+   "slug": "find-flexible-work-that-fits-my-skills-and-schedule"
+  },
+  {
+   "id": "ch14",
+   "n": 14,
+   "cat": "home",
+   "t": "Decide where to live",
+   "job": "Weigh your future housing options calmly, understand the main types of living and care, and make a choice that fits your health, money and heart.",
+   "check": [
+    "I know the main types of living and care, and what each costs near me",
+    "I have talked with family about my wishes",
+    "I have toured or researched at least one option",
+    "I know who to call for free local help",
+    "I have a list of care options near me, and I checked their ratings and inspection reports"
+   ],
+   "more": false,
+   "tips": [
+    "Stay and adapt: Many people prefer to stay in their current home for as long as possible, with a few changes (chapter 15) and some help (chapter 16).",
+    "Active Lifestyle Community: Homes or apartments for people 55 and older, with clubs, classes and social events, but no care included.",
+    "Independent living: Apartments or homes for people 55 or 62 and older, with meals and activities, but usually no hands-on care."
+   ],
+   "dyk": "",
+   "prompts": [
+    {
+     "name": "Compare my housing options",
+     "text": "I am [age] and live in [city, state]. My budget for housing and care is about [amount] a month. My health today is [situation], and I worry about [concerns]. What matters most to me is [priorities]. Compare these options for me in a simple table: staying in my home with some help, moving to a smaller home, independent living, assisted living, and a continuing care community. For each one, show the typical cost range in my area, the pros, the cons, and questions I should ask. Remind me which costs I need to verify."
+    },
+    {
+     "name": "Find long-term care options near me",
+     "text": "I'm looking for [type of care] near [city or ZIP code], within about [number] miles. I would pay with [savings, long-term care insurance, Medicaid or veterans benefits]. My must-haves are [needs].\n1. List the facilities in my area, with their address, phone number and website if you have them.\n2. For each one, note the type of care, any public ratings, and whether it may accept Medicaid.\n3. Tell me where to check ratings and state inspection reports for each one.\n4. Give me 10 questions to ask when I call or visit."
+    }
+   ],
+   "slug": "decide-where-to-live"
+  },
+  {
+   "id": "ch15",
+   "n": 15,
+   "cat": "home",
+   "t": "Make my home safer and easier to use",
+   "job": "Find and fix the hazards in your home so you can live there safely and comfortably for years to come.",
+   "check": [
+    "At least one entrance with no steps, or a ramp",
+    "Sturdy handrails on both sides of outdoor steps",
+    "Walkways free of cracks, leaves, moss and ice (line up snow and leaf help before you need it)",
+    "House number easy to see from the street, day and night, so emergency crews can find you",
+    "A shelf or bench by the door for packages and grocery bags",
+    "Motion-sensor or dusk-to-dawn lights at every door and along the driveway",
+    "Video doorbell, so you can see and talk to visitors without opening the door",
+    "Outdoor security cameras covering the doors, driveway and back yard, with alerts to your phone"
+   ],
+   "more": true,
+   "tips": [
+    "Falls are the biggest home danger. Start with stairs, bathrooms and night-time paths.",
+    "Low-cost fixes go a long way: night lights, non-slip mats, removing loose rugs, and grab bars by the toilet and tub.",
+    "An occupational therapist can do a home safety visit. Ask your doctor; Medicare may cover it with a referral."
+   ],
+   "dyk": "",
+   "prompts": [
+    {
+     "name": "Do a room-by-room safety check",
+     "text": "Help me do a home safety check, one room at a time. My home has [list all of the rooms]. Things that are getting harder for me are [challenges]. For each room, ask me a few simple questions, then tell me the top fixes in order of importance, with a rough cost and whether I can do it myself or need help."
+    },
+    {
+     "name": "Make a home-improvement plan on a budget",
+     "text": "Here are the home safety fixes I want to make: [list]. My budget is [amount]. Put them in a plan, cheapest and most important first, and tell me which ones may be free or discounted through local programs."
+    }
+   ],
+   "slug": "make-my-home-safer-and-easier-to-use"
+  },
+  {
+   "id": "ch16",
+   "n": 16,
+   "cat": "home",
+   "t": "Find and evaluate reliable help",
+   "job": "Find trustworthy people for home repairs, chores, rides or care, and check them before you hire.",
+   "check": [
+    "I have identified exactly what I need help with, what is in scope, and what is out of scope",
+    "I have called at least three local companies to get quotes and confirm availability",
+    "I have at least three quotes",
+    "I have vetted my preferred company by checking its license, insurance and reviews",
+    "I have a written agreement",
+    "I did not pay in full up front",
+    "I have prepared the space before their arrival",
+    "I have completed the final inspection and payment, and have decided whether I will provide an online review of their service"
+   ],
+   "more": false,
+   "tips": [
+    "Never pay the full amount up front. A small deposit is normal but a demand for cash or gift cards is a red flag for a scam.",
+    "For in-home care, ask whether an agency handles background checks and provides backup staff. Hiring privately can cost less, but you may have employer responsibilities."
+   ],
+   "dyk": "",
+   "prompts": [
+    {
+     "name": "Make a hiring checklist",
+     "text": "I need to hire [type of help] in [city or ZIP]. Give me a simple checklist for:"
+    },
+    {
+     "name": "Compare quotes",
+     "text": "I got these quotes for [job]: [paste quotes]. Compare them in a simple table. Point out what is missing, anything that seems unusual, and questions I should ask before I choose."
+    }
+   ],
+   "slug": "find-and-evaluate-reliable-help"
+  },
+  {
+   "id": "ch17",
+   "n": 17,
+   "cat": "home",
+   "t": "Declutter and decide what to do with my belongings",
+   "job": "Sort through a lifetime of belongings with less stress, and decide what to keep, give, sell or let go.",
+   "check": [
+    "Send photos of items to family, or invite them over to pick, with no pressure",
+    "Set a date to pick things up, and let the rest go after that",
+    "Write down or record the story behind special items",
+    "Get a certified appraisal before you sell",
+    "For a large collection or a whole house, call an auction house or estate sale company",
+    "Use AI with a photo to learn what similar items sold for",
+    "Ask someone who uses eBay to help with listing and shipping the first time, or use a consignment store that sells on eBay for you",
+    "Try Facebook Marketplace, Nextdoor, Craigslist or OfferUp"
+   ],
+   "more": true,
+   "tips": [
+    "Donate: Many charities will pick up donations for free. Or many communities have a “Buy Nothing” group on Facebook where items can be posted for pickup.",
+    "Selling: Classifieds are out, so it’s Facebook Marketplace, Nextdoor, Craigslist and OfferUp for local sales, and eBay for stuff you can ship.",
+    "Valuable stuff: Get a certified appraiser who doesn’t offer to buy the item. For a lot of things, use an auction house, consignment shop or estate sale company. Sometimes it can be difficult to find a buyer willing to pay the appraisal amount."
+   ],
+   "dyk": "",
+   "prompts": [
+    {
+     "name": "Make a declutter plan",
+     "text": "I want to declutter my home. The areas are [list]. I can spend about [hours] a week. Make me a simple week-by-week plan, starting with the easiest area, and give me a quick rule for deciding what to keep, give to family, sell, donate or toss."
+    },
+    {
+     "name": "Find out what something is worth",
+     "text": "Say this entire prompt into AI, or type it:\nI'm sending photos of [what you think the item is, like \"my grandmother's teapot\"]. It's about [size, like \"8 inches tall\"], and I've had it since [about when or where it came from]. Please tell me what it is, about when it was made, and what it might be worth. Then tell me the best places to sell it or donate it. If it might be valuable, tell me how to get a real appraisal."
+    },
+    {
+     "name": "Find places to donate near me",
+     "text": "I live in [city or ZIP code] and I want to donate [list your items]. Please find the best places near me to donate each type of item, including charities that offer free pickup. For each place, tell me what they accept, whether they give a tax receipt, and their phone number or website."
+    }
+   ],
+   "slug": "declutter-and-decide-what-to-do-with-my-belongings"
+  },
+  {
+   "id": "ch18",
+   "n": 18,
+   "cat": "safety",
+   "t": "Prepare for severe weather and emergencies",
+   "job": "Make a simple plan and kit, and get ready for storms, heat, cold and blackouts, so you stay safe whether you stay home or need to leave quickly.",
+   "check": [
+    "I have a written emergency plan",
+    "My go bag is packed",
+    "I have 3 days of water and food",
+    "I signed up for local alerts",
+    "Flashlights, batteries and chargers are ready",
+    "I know where the nearest shelter or cooling center is",
+    "My utility knows about my medical equipment, if I have any"
+   ],
+   "more": false,
+   "tips": [
+    "Have a \"go bag\" with medications, copies of documents, phone charger, glasses, cash and a few days of supplies.",
+    "Keep at least 3 days of water (1 gallon per person per day) and non-perishable food."
+   ],
+   "dyk": "",
+   "prompts": [
+    {
+     "name": "Make my emergency plan",
+     "text": "I live in [city, state] with [people and pets]. My medical needs include [needs]. Help me make a simple household emergency plan: the most likely emergencies where I live, what to do for each, where to meet, who to call, and what to pack. Keep it to one page."
+    },
+    {
+     "name": "Build my emergency kit list",
+     "text": "Make me a checklist for an emergency go bag and a home kit for [number] people and [pets]. I take [medications/medical supplies]. Provide an estimated cost for each item and tell me where I could purchase it."
+    },
+    {
+     "name": "Plan for my local weather risks",
+     "text": "I live in a [home type] in [city, state]. My medical needs include [needs]. What severe weather risks should I prepare for where I live? For each one, give me a simple before, during and after checklist."
+    },
+    {
+     "name": "Plan for a long power outage",
+     "text": "Help me plan for a power outage that lasts three days, one that lasts seven days, and one that lasts fourteen days. I depend on [list]. Tell me what to buy, what to do in the first hour, how to keep food and medicine safe, and when I should go somewhere else."
+    }
+   ],
+   "slug": "prepare-for-severe-weather-and-emergencies"
+  },
+  {
+   "id": "ch19",
+   "n": 19,
+   "cat": "safety",
+   "t": "Improve my home security",
+   "job": "Make your home harder to break into and feel safer, without spending a lot.",
+   "check": [
+    "Doors have deadbolts and stay locked",
+    "Outside lights work at night",
+    "Smart devices have new passwords",
+    "I know how to check a worker's ID"
+   ],
+   "more": false,
+   "tips": [
+    "Lock doors and windows, even when you're home. Add deadbolts if you don't have them.",
+    "A video doorbell lets you see who's there without opening the door.",
+    "Change default passwords on cameras and smart devices, and turn on two-step verification (chapter 8)."
+   ],
+   "dyk": "",
+   "prompts": [
+    {
+     "name": "Do a home security check",
+     "text": "Help me do a home security check. My home has [doors, windows, lighting, garage details]. My budget is [amount]. Ask me a few questions, then give me the top improvements in order of importance, with rough costs, and which ones I can do myself."
+    },
+    {
+     "name": "Choose a motion security camera or video doorbell",
+     "text": "I want a video doorbell or security camera. I have [phone type] and [Wi-Fi details]. Compare three good options in a simple table, including monthly fees, ease of setup, and privacy settings I should turn on."
+    }
+   ],
+   "slug": "improve-my-home-security"
+  },
+  {
+   "id": "ch20",
+   "n": 20,
+   "cat": "legacy",
+   "t": "Explore my options for a trust or will",
+   "job": "Choose the easiest way to get a will or trust in place, whether that's an online service, a lawyer, or a mix of both, and get it done.",
+   "check": [
+    "My home",
+    "Vacation home, rental property, land or timeshare",
+    "Safe deposit box (and where the key is)",
+    "Cars, trucks and motorcycles",
+    "RV, boat, trailer or golf cart",
+    "Checking and savings accounts",
+    "CDs and money market accounts",
+    "Payable-on-death beneficiary added where possible"
+   ],
+   "more": true,
+   "tips": [
+    "A will says who gets your property, who handles your estate, and who you want to care for any minor children or pets. It usually goes through probate court, which can take months and cost money.",
+    "Many things already pass outside a will, like retirement accounts, life insurance and any account with a named beneficiary. Check those names first. It's free, often done online in minutes, and it's one of the most important steps in this chapter.",
+    "Transfer-on-death deeds: In states that allow them, you can name who gets your house when you die, without probate and without a trust. Follow your state’s signing and recording rules."
+   ],
+   "dyk": "",
+   "prompts": [
+    {
+     "name": "Learn which option may fit me",
+     "text": "I live in [state]. I own [rough list]. I want my things to go to [people, by relationship]. Explain in simple language the difference between a will and a living trust in my state, the pros and cons of each for my situation, and the questions I should ask a lawyer."
+    },
+    {
+     "name": "Prepare for the lawyer meeting",
+     "text": "I am meeting an estate planning lawyer. Make me a one-page list of what to bring, the decisions I should think about ahead of time, and 10 questions to ask, including about fees. Remind me this is not legal advice."
+    },
+    {
+     "name": "Compare online will services for me",
+     "text": "I want to make my [will or living trust] online. I live in [your state]. Compare FreeWill, LegalZoom, Trust & Will, Quicken WillMaker and Rocket Lawyer for someone like me. Show me a simple table with the current price, any yearly fees, whether a lawyer can review my documents, and how signing works in my state. Then tell me which one you'd suggest for a beginner, and why."
+    }
+   ],
+   "slug": "explore-my-options-for-a-trust-or-will"
+  },
+  {
+   "id": "ch21",
+   "n": 21,
+   "cat": "legacy",
+   "t": "Document my wishes for the future",
+   "job": "Write down your health care wishes and choose someone to speak for you if you cannot.",
+   "check": [
+    "I chose someone to speak for me",
+    "My advance directive is signed",
+    "My doctor and my family have copies",
+    "I have a financial power of attorney"
+   ],
+   "more": false,
+   "tips": [
+    "An advance directive usually includes a living will (your treatment wishes) and a health care power of attorney (which names the person who speaks for you).",
+    "A financial power of attorney lets someone handle money matters if you can't.",
+    "Talk with the person you choose, and give copies to them and your doctor."
+   ],
+   "dyk": "",
+   "prompts": [
+    {
+     "name": "Think through my wishes",
+     "text": "Help me think through my wishes for medical care if I could not speak for myself. Ask me simple questions one at a time about what matters most to me, then write a plain-language summary I can share with my family and doctor. Tell me which official form I need in [state]."
+    },
+    {
+     "name": "Start the conversation",
+     "text": "I want to talk with my [relationship] about my wishes for the future, and I'm nervous. Give me a gentle way to bring it up, three things to say, and how to handle it if they don't want to talk about it."
+    }
+   ],
+   "slug": "document-my-wishes-for-the-future"
+  },
+  {
+   "id": "ch22",
+   "n": 22,
+   "cat": "legacy",
+   "t": "Organize my documents and accounts",
+   "job": "Gather your important papers in one place so you, or someone you trust, can find them quickly. Keep track of your online accounts too, and plan what happens to them after you're gone.",
+   "check": [
+    "Death certificates: Order 10 or more certified copies through the funeral home. Banks, insurers and agencies each want one.",
+    "Will or trust: Give it to the executor or trustee named in it.",
+    "Funeral wishes and any prepaid funeral plan: Share with family and the funeral home right away.",
+    "Military discharge papers (DD-214): Needed for veterans burial benefits.",
+    "Birth and marriage certificates, Social Security card: Often needed to claim survivor benefits.",
+    "Social Security: The funeral home usually reports the death. Payments stop, and a spouse may qualify for survivor benefits.",
+    "Medicare and Medicare plans: Social Security tells Medicare. Cancel any supplement or drug plan to stop premiums.",
+    "Pension and VA benefits: Call each one. A spouse may keep receiving part of the pension."
+   ],
+   "more": true,
+   "tips": [
+    "Key documents include IDs, Social Security and Medicare cards, insurance policies, wills and directives, deeds and titles, tax returns, and account lists.",
+    "Keep originals in a fireproof box or safe deposit box, and tell a trusted person where they are.",
+    "Scanned copies are helpful, but store them securely (see \"Your digital accounts and digital legacy\" below)."
+   ],
+   "dyk": "",
+   "prompts": [
+    {
+     "name": "Make a step-by-step plan for my family",
+     "text": "I want to leave someone a simple, step-by-step guide to follow when I pass away, so they know exactly what to do and where to find everything. Interview me first. Ask me one question at a time, and wait for my answer before you ask the next one. Ask about the people to call, my wishes, where my will and important papers are, my home, bills, bank and retirement accounts, insurance, benefits like Social Security, my digital accounts, and my pets. Then write a checklist in plain language, organized by the first day, the first week, the first month, and the months after."
+    },
+    {
+     "name": "Set up a legacy contact",
+     "text": "Walk me through the legacy contact, inactive account or emergency access options for my [devices and accounts], one step at a time. Explain what each option allows. Wait for me to say \"done\" before the next step."
+    }
+   ],
+   "slug": "organize-my-documents-and-accounts"
+  },
+  {
+   "id": "ch23",
+   "n": 23,
+   "cat": "legacy",
+   "t": "Make it easier for my family to help in a medical emergency",
+   "job": "Put the key information your family would need in one place, so they can act fast if something happens.",
+   "check": [
+    "My emergency sheet is filled in",
+    "Copies are on the fridge and with family",
+    "Medical ID or Emergency information is filled in and visible from the lock screen",
+    "Everyone knows their role"
+   ],
+   "more": false,
+   "tips": [
+    "Include your doctors, medications, allergies, conditions, insurance, emergency contacts, and where your documents are.",
+    "Keep a copy on the fridge, in your wallet, and with a trusted person.",
+    "Fill in Medical ID (iPhone) or Emergency information (Android), and enable “Show When Locked” or the equivalent setting so first responders can see key details from your lock screen."
+   ],
+   "dyk": "",
+   "prompts": [
+    {
+     "name": "Create my emergency information sheet",
+     "text": "Help me create a one-page emergency information sheet. Ask me questions one at a time about my doctors, medications, allergies, conditions, emergency contacts and insurance. Then format it as a clean, big-print page I can print, with blanks where I will fill in ID numbers by hand."
+    },
+    {
+     "name": "Plan who does what",
+     "text": "If I have a health emergency, I want my family to know who does what. My helpers are [names and relationships]. Suggest a simple plan for who calls whom, who handles pets, bills and the house, and what each person needs to know."
+    }
+   ],
+   "slug": "make-it-easier-for-my-family-to-help-in-a-medical-emergency"
+  },
+  {
+   "id": "ch24",
+   "n": 24,
+   "cat": "legacy",
+   "t": "Record and share family stories and traditions",
+   "job": "Capture your stories, recipes and traditions so they live on for future generations.",
+   "check": [
+    "I've picked one story, recipe or tradition to capture",
+    "I've recorded it or written it down",
+    "I've shared it with family"
+   ],
+   "more": false,
+   "tips": [
+    "Start small: one story, one recipe or one photo with its story.",
+    "Recording your voice or video is often easier and more personal than writing.",
+    "Interviews work well. Ask a grandchild to interview you, or use AI to prompt your memories."
+   ],
+   "dyk": "",
+   "prompts": [
+    {
+     "name": "Preserve my memories",
+     "text": "Help me record my life stories. Interview me about [period of my life], asking one gentle question at a time, and follow up on the interesting details. After 10 questions, turn my answers into a short story in my own voice that I can share with my family."
+    },
+    {
+     "name": "Preserve a family tradition",
+     "text": "Help me write down our family tradition of [tradition], so my grandchildren can carry it on. Ask me questions about how it started, how we do it, and what it means to us. Then write it up as a one-page keepsake, with steps if it's a recipe or ritual."
+    }
+   ],
+   "slug": "record-and-share-family-stories-and-traditions"
+  },
+  {
+   "id": "ch25",
+   "n": 25,
+   "cat": "health",
+   "t": "Prepare for a medical appointment",
+   "job": "Walk into your appointment with your questions ready, and walk out understanding the plan.",
+   "check": [
+    "My top three questions are written down",
+    "My medication list is up to date",
+    "I know my next steps after the visit"
+   ],
+   "more": false,
+   "tips": [
+    "Write your top three questions down, most important first. Ask them at the start of the visit, not at the door.",
+    "Bring a list of every medication and supplement you take, with doses.",
+    "It's fine to bring a friend or family member to listen and take notes, or even phone-a-friend while you are with the clinician."
+   ],
+   "dyk": "",
+   "prompts": [
+    {
+     "name": "Get my questions ready",
+     "text": "I have a [type of doctor] appointment about [reason]. My symptoms are [symptoms, when they started, what helps]. Help me prepare: list the most important questions to ask, in order, and the details my doctor will probably want to know. Keep it to one page I can print."
+    }
+   ],
+   "slug": "prepare-for-a-medical-appointment"
+  },
+  {
+   "id": "ch26",
+   "n": 26,
+   "cat": "health",
+   "t": "Organize my medications and health appointments",
+   "job": "Keep your medications, refills and appointments in one simple system, so nothing slips through the cracks.",
+   "check": [
+    "My medication list is complete and printed",
+    "My reminders are set",
+    "My pharmacist has reviewed my medications this year"
+   ],
+   "more": false,
+   "tips": [
+    "Keep one up-to-date medication list with name, dose, time of day and the reason you take it. Bring it to every appointment.",
+    "Use a weekly pill organizer, and set phone alarms or medication reminders.",
+    "Ask your pharmacist for a medication review once a year. Some Medicare drug plans offer this for free."
+   ],
+   "dyk": "",
+   "prompts": [
+    {
+     "name": "Build my medication list",
+     "text": "Help me create a simple medication list I can print. I take: [medication names, doses and times]. Put them in a table with columns for the name, dose, when I take it, and what it's for, using the reasons I provide. Leave a blank if I haven't given a reason. Then point out anything I should ask my pharmacist about, like possible interactions, but don't tell me to change anything."
+    },
+    {
+     "name": "Set up my reminder system",
+     "text": "I use [device]. Walk me through setting up reminders for my medications at [times] and for my upcoming appointments, one step at a time."
+    }
+   ],
+   "slug": "organize-my-medications-and-health-appointments"
+  },
+  {
+   "id": "ch27",
+   "n": 27,
+   "cat": "health",
+   "t": "Make sense of health information",
+   "job": "Understand test results, diagnoses and health news, and tell trustworthy information from hype.",
+   "check": [
+    "I understand my latest test results",
+    "I know how to check a health claim",
+    "I have my questions ready for my doctor"
+   ],
+   "more": false,
+   "tips": [
+    "AI is good at explaining medical terms and test results in plain language.",
+    "AI can be wrong, and it doesn't know your full history. Use it to understand and prepare, then confirm with your doctor.",
+    "Trust sources ending in .gov, major medical centers, and established nonprofits. Be wary of anything selling a product."
+   ],
+   "dyk": "",
+   "prompts": [
+    {
+     "name": "Explain my test results",
+     "text": "Explain these test results in simple language: [paste results]. Tell me what each item measures, which ones are outside the normal range, and what questions I should ask my doctor."
+    },
+    {
+     "name": "Check a health claim for misinformation",
+     "text": "I saw this health claim: \"[the claim]\". Is it supported by good evidence? Explain in plain language, tell me which trusted sources I can check, and point out any red flags that it might be misleading or selling something."
+    }
+   ],
+   "slug": "make-sense-of-health-information"
+  },
+  {
+   "id": "ch28",
+   "n": 28,
+   "cat": "health",
+   "t": "Make healthy eating easier and more affordable",
+   "job": "Plan simple, healthy meals that fit your budget, your health needs and your energy.",
+   "check": [
+    "Write down everything I eat and drink for three days, including snacks",
+    "Notice when I skip meals, snack out of boredom, or eat late at night",
+    "Add up how often I eat out or order takeout each week, and what it costs",
+    "List the healthy meals I already like and make well",
+    "Ask what my health conditions mean for my diet, like salt, sugar or cholesterol limits",
+    "Ask whether any of my medicines don't mix with certain foods or drinks",
+    "Ask whether a registered dietitian could help (ask about Medicare coverage and a doctor’s referral)",
+    "Pick one or two changes to start with, not ten"
+   ],
+   "more": true,
+   "tips": [
+    "Plan a week of meals at once. It saves money, trips to the store and decision fatigue.",
+    "Cook once, eat twice. Leftovers and freezer meals make busy days easier.",
+    "Ingredients that are generally recognized to be both cheaper and high in nutrition include beans, oatmeal, eggs, frozen spinach or kale, frozen broccoli, sweet potatoes and cabbage."
+   ],
+   "dyk": "",
+   "prompts": [
+    {
+     "name": "What’s for dinner tonight?",
+     "text": "I need an idea for dinner tonight for [number of people]. Here's what I have on hand: [list your ingredients, or attach a photo of your fridge and pantry].\nGive me three simple ideas that use what I already have, then pick your favorite and walk me through it step by step. Tell me if I'm missing just one or two items, and what I could use instead."
+    },
+    {
+     "name": "Plan my meals for the week",
+     "text": "Plan a week of simple, healthy meals for [number] people on a budget of about [amount]. I like [foods], I avoid [foods], and I need to [health needs]. I want to cook about [how often]. Include a grocery list sorted by store section, and use leftovers to save time."
+    },
+    {
+     "name": "Make a recipe easier or healthier",
+     "text": "Here is a recipe I love: [recipe or dish name]. Make it [healthier, cheaper, easier, or for one person] without losing the flavor. Give me the new ingredients and simple steps in large, easy-to-follow print."
+    }
+   ],
+   "slug": "make-healthy-eating-easier-and-more-affordable"
+  },
+  {
+   "id": "ch29",
+   "n": 29,
+   "cat": "health",
+   "t": "Build an exercise routine I can stick with",
+   "job": "Create a simple, safe exercise routine that fits your body, your interests and your schedule.",
+   "check": [
+    "Tell my doctor what I plan to do, especially if I have heart, joint, balance or breathing concerns",
+    "Ask whether any of my medicines affect exercise, like blood pressure or diabetes medicines",
+    "Ask about physical therapy if I have pain or an old injury",
+    "Choose one goal I really care about, like walking a mile, keeping up with the grandkids, building muscle, or getting up from a chair more easily",
+    "Write down where I'm starting today, like how far I can walk or how many times I can stand up from a chair",
+    "List activities I like, or used to like, such as walking, dancing, swimming, biking or gardening",
+    "Decide whether I'd rather exercise alone, with a friend, or in a class",
+    "Make sure my week includes heart-healthy movement, strength, balance and stretching"
+   ],
+   "more": true,
+   "tips": [
+    "Talk to your doctor before starting something new, especially if you have heart, joint or balance concerns.",
+    "Aim for a mix over the week: movement that gets your heart going, strength, balance and stretching.",
+    "Start small. Ten minutes a day is a real start, and you can build from there."
+   ],
+   "dyk": "",
+   "prompts": [
+    {
+     "name": "Create my exercise plan",
+     "text": "Create a simple 4-week exercise plan to help me reach my goal: [your goal]. I enjoy [activities], and I have [health limits].\nI want to work out for about [number] minutes, [number] days a week. I will exercise [at home, outside, at a gym or in a pool]. Make it easy to follow: list each workout day by day, with the steps for each exercise, how many times to repeat each one, and how long to rest. Include strength, balance and stretching. Tell me how I'll know I'm making progress, give me a few tips to stay motivated, and tell me what to check with my doctor first."
+    }
+   ],
+   "slug": "build-an-exercise-routine-i-can-stick-with"
+  },
+  {
+   "id": "ch30",
+   "n": 30,
+   "cat": "health",
+   "t": "Protect my brain and lower my risk of dementia",
+   "job": "Learn steps that may help lower your risk of dementia, and build them into your everyday life.",
+   "check": [
+    "Check my blood pressure regularly, and keep it in my target range",
+    "Get my cholesterol checked, and treat high LDL",
+    "Keep my blood sugar in a healthy range",
+    "Have a yearly Medicare Annual Wellness Visit",
+    "Take a free hearing test every year",
+    "Use hearing aids if I need them",
+    "Get an eye exam every year or two, and treat cataracts",
+    "Move my body most days of the week"
+   ],
+   "more": true,
+   "tips": [
+    "Evidence that commercial brain games prevent dementia is limited. Learning something new and challenging can help keep your mind active. And AI is a patient tutor. It can teach you almost anything, at your pace.",
+    "Some forgetfulness is a normal part of aging. If memory changes worry you or your family, talk to your doctor. Many causes are treatable.",
+    "Medicare's Annual Wellness Visit includes a check for memory and thinking problems. If you’re eligible and your provider accepts Medicare’s approved amount as full payment, the visit is free. Additional tests or treatment may cost extra."
+   ],
+   "dyk": "",
+   "prompts": [
+    {
+     "name": "Make my personal brain health plan",
+     "text": "Using the Lancet Commission's 14 risk factors for dementia, help me make a personal brain health plan. I am [age]. My blood pressure is [number, or \"I don't know\"], my cholesterol is [number, or \"I don't know\"], and I [do / don't] have diabetes. I [smoke / don't smoke], I drink about [amount], I exercise [how often], I sleep about [hours] a night, and I see friends or family [how often]. My last hearing test was [when], and my last eye exam was [when]. Ask me anything else you need, one question at a time. Then give me my top three risk factors to work on, one small step for each this month, and questions to ask my doctor. Don't diagnose me."
+    },
+    {
+     "name": "Learn something new",
+     "text": "I have always wanted to learn [subject or skill]. Be my patient tutor. Make me a simple 2-week plan with short daily lessons of about [minutes] minutes, starting from the very beginning. Then teach me the first lesson and quiz me gently at the end."
+    }
+   ],
+   "slug": "protect-my-brain-and-lower-my-risk-of-dementia"
+  },
+  {
+   "id": "ch31",
+   "n": 31,
+   "cat": "health",
+   "t": "Protect and improve my hearing",
+   "job": "Check your hearing, protect what you have, and find affordable help if you need it.",
+   "check": [
+    "I know whether I need a hearing test",
+    "I have compared my options",
+    "I have turned on live captions on my phone or TV",
+    "I take a free hearing test every year",
+    "I know whether OTC or prescription hearing aids fit me better"
+   ],
+   "more": false,
+   "tips": [
+    "Common causes of hearing loss include years of loud noise from things like concerts, lawn mowers, power tools, sirens and earbuds turned up high, earwax buildup, and some medicines. Diabetes and high blood pressure can play a role too.",
+    "The top signals of possible hearing loss are turning up the TV, asking people to repeat themselves, or struggling in noisy restaurants.",
+    "Over-the-counter hearing aids are now sold without a prescription for mild to moderate hearing loss, often for much less than traditional aids."
+   ],
+   "dyk": "",
+   "prompts": [
+    {
+     "name": "Compare hearing aid options",
+     "text": "Help me compare hearing aid options: over-the-counter, prescription, earbuds with hearing features like AirPods Pro, and hearing glasses like Nuance Audio. My budget is about [amount], my insurance is [plan], and I use [phone]. Make a simple table with cost, who each option fits, and pros and cons. Tell me what to check before I buy."
+    }
+   ],
+   "slug": "protect-and-improve-my-hearing"
+  },
+  {
+   "id": "ch32",
+   "n": 32,
+   "cat": "health",
+   "t": "Use accessibility features on my phone and TV",
+   "job": "Turn on the built-in features that make your phone and TV easier to see, hear and use.",
+   "check": [
+    "My phone text is big enough to read easily",
+    "I have tried at least two accessibility features",
+    "My TV captions or clear voice setting is on"
+   ],
+   "more": false,
+   "tips": [
+    "Accessibility features are free and built in. You don't need to buy anything.",
+    "On both iPhone and Android, look in Settings > Accessibility.",
+    "Popular features: larger text, bold text, a magnifier, captions, having the phone read text out loud, and voice control."
+   ],
+   "dyk": "",
+   "prompts": [
+    {
+     "name": "Set up my phone to be easier to use",
+     "text": "I use a [phone] and I have trouble with [seeing small text, hearing calls, typing, or holding the phone]. Recommend the built-in accessibility settings that would help me most, and walk me through turning on each one, one step at a time. Wait for me to say \"done\" before the next step."
+    },
+    {
+     "name": "Make my TV easier to hear and see",
+     "text": "I have a [TV brand or streaming device]. Walk me through turning on captions and any setting that makes voices clearer, one step at a time."
+    }
+   ],
+   "slug": "use-accessibility-features-on-my-phone-and-tv"
+  },
+  {
+   "id": "ch33",
+   "n": 33,
+   "cat": "travel",
+   "t": "Plan an affordable trip",
+   "job": "Plan a trip you'll love that fits your budget, from the destination to the details. Plan around any mobility or health needs, so the trip is a joy rather than a strain.",
+   "check": [
+    "I have chosen a destination and dates",
+    "I have a budget and a simple itinerary",
+    "I have confirmed prices and details on official websites",
+    "My passport is valid for at least six months after my trip, or I have a REAL ID for flights in the U.S.",
+    "I have asked AI about entry rules, customs and what I can and can't bring home",
+    "I have asked AI about tipping and local customs where I'm going",
+    "I have requested assistance from my airline or transportation",
+    "I have asked my hotel the right questions"
+   ],
+   "more": true,
+   "tips": [
+    "In many states, you can add your driver's license or passport to Apple Wallet, Google Wallet or Samsung Wallet and show your phone at TSA security. Bring your physical ID too; a digital ID does not replace a passport for international travel.",
+    "If your flight is canceled or badly delayed and you decide not to go, U.S. airlines must give you an automatic cash refund, not just a travel credit.",
+    "A small tracker, like an Apple AirTag or Samsung SmartTag, in your suitcase shows you where your bag is, and many airlines can use it to find a lost bag."
+   ],
+   "dyk": "",
+   "prompts": [
+    {
+     "name": "Plan my trip",
+     "text": "Help me plan an affordable [number]-day trip to [destination, or the kind of place I want]. My budget is about [amount] for [number] people, I'd like to go in [season or dates], and I prefer a [relaxed, moderate, or busy] pace. Suggest the best time to go, ways to save on travel and lodging, and a simple day-by-day itinerary."
+    },
+    {
+     "name": "Find ways to save",
+     "text": "Here is my trip plan: [plan]. Find ways to make it cheaper without making it less enjoyable, like different dates, lodging, transportation or free activities. Show me the likely savings for each idea."
+    },
+    {
+     "name": "Plan an accessible trip",
+     "text": "I am planning a trip to [destination] by [plane, train, car, or cruise]. I [use a cane, use a wheelchair, tire easily, or my health need]. Help me plan it: what to request when booking, questions to ask hotels and transportation, how to pace each day, and a packing checklist for my needs."
+    }
+   ],
+   "slug": "plan-an-affordable-trip"
+  },
+  {
+   "id": "ch34",
+   "n": 34,
+   "cat": "travel",
+   "t": "Find interesting experiences close to home",
+   "job": "Discover fun, affordable things to do near home, from hidden gems to new hobbies.",
+   "check": [
+    "I have a list of local experiences to try",
+    "I have tried one new place this month"
+   ],
+   "more": false,
+   "tips": [
+    "Many museums offer free days and discounts, and libraries often lend free museum passes.",
+    "Local parks departments, colleges and community centers have calendars full of low-cost events.",
+    "AI may suggest places that have closed or changed hours. Always check before you go."
+   ],
+   "dyk": "",
+   "prompts": [
+    {
+     "name": "Find new things to do near me",
+     "text": "I live in [city or ZIP code]. I enjoy [interests]. Suggest 10 kinds of local experiences in my area that I might enjoy, from free to about [amount], and tell me where to look to find current events and hours."
+    },
+    {
+     "name": "Plan a day out",
+     "text": "Help me plan a relaxed day out in [area] to [activity] with [who]. Include a simple schedule, a lunch idea, and tips to make it comfortable, like parking, rest stops and accessibility."
+    }
+   ],
+   "slug": "find-interesting-experiences-close-to-home"
+  },
+  {
+   "id": "ch35",
+   "n": 35,
+   "cat": "purpose",
+   "t": "Discover what gives my life meaning and purpose",
+   "job": "Get clear on what matters most to you now, and find a few ways to build more of it into your days.",
+   "check": [
+    "I know the themes that matter most to me",
+    "I have tried one small step this month",
+    "I have chosen a guiding ideal and written it down",
+    "I pray or reflect each day on how to live my purpose"
+   ],
+   "more": false,
+   "tips": [
+    "Look back to look forward. What you loved doing at 10, 30 and 50 often points to what will feel meaningful now.",
+    "AI is a good thinking partner here. It asks questions, listens without judging, and helps you turn ideas into a plan.",
+    "For many of us, faith is at the heart of a meaningful life. A simple daily prayer practice can keep you grounded and pointed in the right direction."
+   ],
+   "dyk": "",
+   "prompts": [
+    {
+     "name": "Find what matters most to me",
+     "text": "I want to find more meaning and purpose in this stage of my life. Ask me up to eight questions, one at a time, about what I have enjoyed, what I care about, and what I am good at. Then summarize the three themes you notice, and suggest two small ways I could bring each one into my week."
+    },
+    {
+     "name": "Turn an idea into a plan",
+     "text": "I would like to [my idea]. Help me make a simple plan to get started this month: the first three small steps, what I need, and how I will know it is working. Keep it realistic for someone with [my energy level, budget, or schedule]."
+    },
+    {
+     "name": "Choose my guiding ideal",
+     "text": "Help me choose one guiding ideal to live by, like love, compassion, kindness or honesty. Ask me up to six questions, one at a time, about the people I admire, the moments I'm proud of, and what I want to be remembered for. Then suggest two or three ideals that fit me, and show me how my top choice could shape one decision, one relationship and one habit this week."
+    },
+    {
+     "name": "Start a daily prayer practice",
+     "text": "Help me build a simple daily prayer practice of about [number] minutes. My faith tradition is [tradition, or \"I'm not sure\"]. Include a time to speak honestly with God about what's worrying me, a time to pray for others by name, and a closing where I ask how I can live my purpose today. Give me a gentle structure and a few example prayers in plain language that fit my tradition."
+    }
+   ],
+   "slug": "discover-what-gives-my-life-meaning-and-purpose"
+  },
+  {
+   "id": "ch36",
+   "n": 36,
+   "cat": "purpose",
+   "t": "Create a daily practice of gratitude",
+   "job": "Build a simple, daily habit of noticing what is good, letting go of old hurts and finding calm, in a way you will actually keep.",
+   "check": [
+    "I have picked a time and a way to practice",
+    "I have written down three good things today",
+    "I have thanked someone this week",
+    "I have named one hurt I want to let go of",
+    "I have begun a forgiveness practice",
+    "I chose patience when I felt frustrated this week",
+    "I have tried a 5-minute meditation",
+    "I have practiced at least three times this week"
+   ],
+   "more": false,
+   "tips": [
+    "Be specific. \"The neighbor who brought in my trash can\" works better than \"my neighbors.\"",
+    "Tie it to something you already do, like your morning coffee or getting into bed.",
+    "Saying thank you out loud counts too. A short note or call to someone you appreciate is gratitude in action."
+   ],
+   "dyk": "",
+   "prompts": [
+    {
+     "name": "Set up my gratitude habit",
+     "text": "Help me start a daily gratitude practice that takes 5 minutes or less. I prefer to [write, say it out loud, or pray] in the [morning or evening]. Give me a simple routine, five questions I can rotate through so it doesn't get stale, and a gentle way to restart if I miss a few days."
+    },
+    {
+     "name": "Write a thank-you note",
+     "text": "Help me write a short, heartfelt thank-you note to [who] for [what they did]. I want it to sound like me: [warm, funny, or simple]. Make it appropriate to send via [communication channel]."
+    },
+    {
+     "name": "Begin letting go of an old hurt",
+     "text": "I'm still carrying resentment about [what happened, in general terms]. Help me begin to let it go. Gently ask me a few questions, one at a time, about how it still affects me. Then suggest a simple 7-day forgiveness practice, with a short reflection or prayer for each day. Remind me that forgiving doesn't mean excusing what happened."
+    },
+    {
+     "name": "Make peace with a regret",
+     "text": "I regret [something from my past]. Help me make peace with it. Ask me what I learned from it, then help me write a short, kind note to myself that acknowledges it honestly, and suggest one thing I can do differently starting today."
+    }
+   ],
+   "slug": "create-a-daily-practice-of-gratitude"
+  },
+  {
+   "id": "ch37",
+   "n": 37,
+   "cat": "purpose",
+   "t": "Stay close to grandchildren and family",
+   "job": "Build warm, regular connections with grandchildren and family, using the tools they use, no matter the distance, and strengthen those relationships over time.",
+   "check": [
+    "I have a regular time to connect with each grandchild",
+    "I have tried one new activity with them",
+    "I have mailed something this month",
+    "I have joined my family's favorite way of communicating",
+    "I have a simple staying-in-touch plan",
+    "I have reached out to someone new this week",
+    "I practiced a conversation with AI, then tried it for real"
+   ],
+   "more": false,
+   "tips": [
+    "Regular and short interactions are better than rare and long. A 5-minute video call every week builds more connection than a long call once a month.",
+    "Meet them where they are. Little ones love video story time; teens may prefer texts, photos or a shared game.",
+    "Ask their parents what works. They know the schedules and the rules."
+   ],
+   "dyk": "",
+   "prompts": [
+    {
+     "name": "Get ideas for staying close",
+     "text": "I have grandchildren ages [ages] who live far away. They like [interests and communication channels]. Give me 10 creative ideas to stay close, matched to each age, including video call activities, things to mail, and ways to share our interests. Make them easy for me to do."
+    },
+    {
+     "name": "Plan a fun video call",
+     "text": "Help me plan a fun 15-minute video call with my [age]-year-old grandchild who loves [interest]. Give me a simple plan with an opening question, one activity or game we can do together on video, and a fun way to end."
+    },
+    {
+     "name": "Learn a family communication tool",
+     "text": "My family uses [tool] and I want to join in. I have a [device]. Walk me through how to set it up and use it, one step at a time, starting from the very beginning. Wait for me to say \"done\" before the next step."
+    },
+    {
+     "name": "Practice a better conversation",
+     "text": "I want to improve my relationship with my [relationship]. Things have felt [distant, tense or strained] because [general situation]. Play the part of my [relationship] so I can practice a warm, honest conversation, and respond the way they might. Afterward, tell me how well I listened, where I could be more patient, and one thing to try in real life this week."
+    }
+   ],
+   "slug": "stay-close-to-grandchildren-and-family"
+  },
+  {
+   "id": "ch38",
+   "n": 38,
+   "cat": "purpose",
+   "t": "Find my people: clubs, classes, and groups nearby",
+   "job": "Find a group, class or club near you where you can enjoy an interest and make new friends.",
+   "check": [
+    "I have a list of three groups to try",
+    "I have gone to one of them",
+    "I have gone back at least twice more"
+   ],
+   "more": false,
+   "tips": [
+    "Start with an interest, not a goal of \"making friends.\" Shared activities make friendships easier.",
+    "Go at least three times before deciding. The first visit is always the most awkward.",
+    "There are plenty of options to consider: service organizations, libraries, parks and recreation departments, community colleges, faith communities, community centers, fitness groups, clubs and volunteer opportunities, just to name a few."
+   ],
+   "dyk": "",
+   "prompts": [
+    {
+     "name": "Find groups near me",
+     "text": "I live in [city or ZIP code] and I would like to meet people who enjoy [my interests]. I can travel about [distance] and I [do or don't] drive. Suggest the kinds of groups, classes and clubs I should look for, the places most likely to offer them, and the words I should search for to find them. Tell me how to check that they are still active."
+    },
+    {
+     "name": "Get ready to go the first time",
+     "text": "I am going to a [type of group] for the first time and I feel a bit nervous. Give me three easy ways to start a conversation, and a simple plan for my first visit."
+    }
+   ],
+   "slug": "find-my-people"
+  },
+  {
+   "id": "ch39",
+   "n": 39,
+   "cat": "purpose",
+   "t": "Find volunteering opportunities that fit me",
+   "job": "Find volunteer work that uses your interests, fits your schedule and energy, and feels worthwhile.",
+   "check": [
+    "I know what kind of volunteering fits me",
+    "I have contacted one organization",
+    "I have tried my first volunteer shift"
+   ],
+   "more": false,
+   "tips": [
+    "Decide what you want first: how many hours, in person or from home, with people or behind the scenes.",
+    "Watch out for \"volunteer\" opportunities that ask you to pay a fee or share bank details. Verify the organization and the reason for the request independently before paying or sharing financial details."
+   ],
+   "dyk": "",
+   "prompts": [
+    {
+     "name": "Find volunteer roles that fit me",
+     "text": "I would like to volunteer in [city or ZIP code]. I care about [causes], I enjoy [skills], and I can give about [hours per week or month], [in person or from home]. Suggest five kinds of volunteer roles that would suit me, the types of organizations that offer them, and three questions I should ask before I sign up."
+    },
+    {
+     "name": "Write my volunteer introduction",
+     "text": "Help me write a short, friendly email to [organization] offering to volunteer. Mention my interest in [what they do], my experience with [skills], and my availability of [schedule]. Keep it under 120 words."
+    }
+   ],
+   "slug": "find-volunteering-opportunities-that-fit-me"
+  },
+  {
+   "id": "ch40",
+   "n": 40,
+   "cat": "purpose",
+   "t": "Share my wisdom and gifts in meaningful ways",
+   "job": "Find a way to pass on what you know and love, whether through mentoring, teaching, creating, or simply listening.",
+   "check": [
+    "I know the top things I have to share",
+    "I have chosen one way to share them",
+    "I have taken the first step"
+   ],
+   "more": false,
+   "tips": [
+    "Your \"ordinary\" skills are valuable to someone. Cooking, budgeting and carpentry count as much as a career.",
+    "There are many ways to share: mentoring, tutoring, teaching a class, writing, recording videos, or one-on-one conversations.",
+    "Young people and new business owners often want mentors, but don't know how to ask. Making the offer matters."
+   ],
+   "dyk": "",
+   "prompts": [
+    {
+     "name": "Discover what I have to share",
+     "text": "Help me figure out what wisdom and skills I could share with others. Ask me up to six questions, one at a time, about my life, work and hobbies. Then list the five most valuable things I could teach or pass on, who would benefit most, and a simple way to share each one."
+    },
+    {
+     "name": "Turn what I know into something to share",
+     "text": "I want to share what I know about [topic] with [who]. Help me turn it into [a one-page guide, a short class outline, or a few stories]. Keep it simple and practical, in my voice."
+    }
+   ],
+   "slug": "share-my-wisdom-and-gifts-in-meaningful-ways"
+  }
+ ]
+}
