@@ -125,16 +125,16 @@ def write(path, content):
 
 def home():
     _rid[0] = 0
-    mosaic = ''.join(f'<a href="{url(T[i])}" title="{e(T[i]["t"])}"><img src="{img(T[i], True)}" alt="{e(T[i]["t"])}" width="640" height="360"></a>' for i in MOSAIC)
     nprompts = sum(len(t['prompts']) for t in TASKS)
-    intro = f'''<section class="intro pad" id="how"><div class="intro-in"><div>
+    intro = f'''<section class="intro pad" id="how"><div class="intro-in one"><div>
 <h1>Navigate everyday life with AI &amp; Tech. Here are the shortcuts.</h1>
 <p class="lead">Free, simple help for {len(TASKS)} everyday tasks. Every task gives you ready-made AI prompts and a checklist, all in one place.</p>
 <ul class="how"><li><b>Pick a task</b><span>Browse the rows below or search for what you want to get done.</span></li><li><b>Copy the prompt</b><span>Fill in the orange boxes, then paste it into ChatGPT, Gemini or any AI.</span></li><li><b>Check it off</b><span>Follow the checklist until the job is done.</span></li></ul>
 <p class="why">Life keeps getting more complicated. You don't have to figure it out alone. <b>You drive. AI navigates.</b></p></div>
-<div class="mosaic"><div class="thumbs">{mosaic}</div><div class="facts"><span><b>{len(TASKS)}</b>everyday tasks</span><span><b>{nprompts}</b>AI prompts</span><span><b>{len(CATS)}</b>topics</span><span><b>Free</b>for everyone</span></div></div></div></section>'''
+</div></div></section>'''
     rows = ''.join(row(h, p, [tile(T[i]) for i in ids]) for h, p, ids in ROWS)
     rows += ''.join(row(c['name'], '', [tile(t) for t in TASKS if t['cat'] == c['id']], f'/{c["id"]}/') for c in CATS)
+    rows += '<section class="breathe pad"><div><p>AI and tech can sometimes be frustrating for everyone. Don\'t let it steal your joy.</p><p>Take a breath and step away. It can be a lot.</p></div></section>'
     index = [{'hay': ' '.join([t['t'], t['job'], C[t['cat']]['name'], t.get('dyk', '')] + t['check'] + t.get('tips', []) + [p['name'] + ' ' + p['text'] for p in t['prompts']]).lower(), 'html': tile(t)} for t in TASKS]
     body = (intro + f'<div id="results" hidden></div><div id="rows"><div id="sections">{rows}</div></div>'
             + f'<section class="band pad" style="margin-top:50px"><div class="band-in">{signup("home")}{BOOK}</div></section>' + ORGS
