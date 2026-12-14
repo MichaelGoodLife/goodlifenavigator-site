@@ -22,7 +22,7 @@ ROWS = [
     ('New to AI? Start here', 'Four short tasks that make everything else easier', ['ch1', 'ch2', 'ch3', 'ch6']),
     ('For the holidays', 'Gifts, gatherings and family time', ['ch24', 'ch37', 'ch10', 'ch36', 'ch34', 'ch33']),
 ]
-MOSAIC = ['ch7', 'ch15', 'ch14']
+MOSAIC = ['ch7', 'ch37', 'ch12', 'ch33', 'ch28', 'ch24', 'ch10', 'ch15', 'ch30', 'ch1', 'ch38', 'ch9', 'ch25', 'ch14', 'ch39', 'ch19']
 
 
 def url(t): return f"/tasks/{t['slug']}/"
@@ -125,14 +125,14 @@ def write(path, content):
 
 def home():
     _rid[0] = 0
-    mosaic = ''.join(f'<img src="{img(T[i])}" alt="" width="1280" height="720">' for i in MOSAIC)
+    mosaic = ''.join(f'<a href="{url(T[i])}" title="{e(T[i]["t"])}"><img src="{img(T[i], True)}" alt="{e(T[i]["t"])}" width="640" height="360"></a>' for i in MOSAIC)
     nprompts = sum(len(t['prompts']) for t in TASKS)
     intro = f'''<section class="intro pad" id="how"><div class="intro-in"><div>
 <h1>AI can help with so much of everyday life. Here are the shortcuts.</h1>
-<p class="lead">Free, simple help for {len(TASKS)} everyday tasks, from spotting a scam to planning a trip. Every task gives you ready-made AI prompts and a checklist, all in one place.</p>
+<p class="lead">Free, simple help for {len(TASKS)} everyday tasks. Every task gives you ready-made AI prompts and a checklist, all in one place.</p>
 <ul class="how"><li><b>Pick a task</b><span>Browse the rows below or search for what you want to get done.</span></li><li><b>Copy the prompt</b><span>Fill in the orange boxes, then paste it into ChatGPT, Gemini or any AI.</span></li><li><b>Check it off</b><span>Follow the checklist until the job is done.</span></li></ul>
 <p class="why">Life keeps getting more complicated. You don't have to figure it out alone. <b>You drive. AI navigates.</b></p></div>
-<div class="mosaic" aria-hidden="true">{mosaic}<div class="facts"><span><b>{len(TASKS)}</b>everyday tasks</span><span><b>{nprompts}</b>AI prompts</span><span><b>{len(CATS)}</b>topics</span><span><b>Free</b>for everyone</span></div></div></div></section>'''
+<div class="mosaic"><div class="thumbs">{mosaic}</div><div class="facts"><span><b>{len(TASKS)}</b>everyday tasks</span><span><b>{nprompts}</b>AI prompts</span><span><b>{len(CATS)}</b>topics</span><span><b>Free</b>for everyone</span></div></div></div></section>'''
     rows = ''.join(row(h, p, [tile(T[i]) for i in ids]) for h, p, ids in ROWS)
     rows += ''.join(row(c['name'], '', [tile(t) for t in TASKS if t['cat'] == c['id']], f'/{c["id"]}/') for c in CATS)
     index = [{'hay': ' '.join([t['t'], t['job'], C[t['cat']]['name'], t.get('dyk', '')] + t['check'] + t.get('tips', []) + [p['name'] + ' ' + p['text'] for p in t['prompts']]).lower(), 'html': tile(t)} for t in TASKS]
