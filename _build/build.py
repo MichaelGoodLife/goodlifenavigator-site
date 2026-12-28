@@ -175,6 +175,7 @@ def task(t):
 <div class="hero pad" style="--pic:url({img(t)})"><div class="hero-in">
 <a class="crumb" href="/{c["id"]}/">{e(c["name"])} · Chapter {t["n"]} in the Field Guide</a>
 <h1>{e(t["t"])}</h1><p class="job">{e(t["job"])}</p>
+<p class="byline">By <a href="/about/">Michael Phillips</a></p>
 <div class="btns"><a class="btn" href="#prompts">Get the prompts</a><a class="btn alt" href="#checklist">See the checklist</a></div></div></div>
 <div class="body pad">
 <section id="prompts"><h2>AI prompts</h2><p class="sub">Fill in the orange boxes, then copy the prompt into ChatGPT, Gemini or any AI you use.</p>
@@ -204,7 +205,7 @@ def build():
         task(t)
     simple('/videos/', 'Real people, real tasks', 'Short stories of people getting everyday things done with a little help from AI.', f'''<div>
 <h1 style="font-size:clamp(34px,4.4vw,52px);margin-bottom:14px">Real people, real tasks</h1>
-<p>Short stories of people getting everyday things done in new ways, with the steps so you can do it too. The first stories are coming soon.</p>
+<p>Short stories of people getting everyday things done in new ways, with the steps so you can do it too. We are gathering them now, and yours could be one.</p>
 <p>Did AI help you get something done, big or small? Tell us about it. We may feature your story, but only with your permission, and we always check with you first.</p>
 <form class="f" name="stories" method="POST" action="/thanks-story/" data-netlify="true" netlify-honeypot="bot-field">
 <input type="hidden" name="form-name" value="stories"><p class="hp"><label>Leave this empty <input name="bot-field"></label></p>
@@ -214,12 +215,25 @@ def build():
 <label class="check"><input type="checkbox" name="ok-to-contact" value="yes" required><span>It's OK to contact me about sharing my story.</span></label>
 <button class="btn" type="submit">Send my story</button></form>
 <p style="margin-top:28px"><a href="/">Browse all {len(TASKS)} tasks</a></p></div>''')
-    simple('/about/', 'About', 'About Good Life Navigator and the 2027 Field Guide.', f'''<div>
+    simple('/about/', 'About and masthead', 'Good Life Navigator is an online publication about using AI and everyday technology. Michael Phillips is the founder, editor and writer.', f'''<div class="about">
 <h1 style="font-size:clamp(34px,4.4vw,52px);margin-bottom:14px">About Good Life Navigator</h1>
-<p>Good Life Navigator helps people use simple AI to get everyday things done with confidence, from spotting scams to planning a trip. Every task, prompt and checklist on this site is free.</p>
-<p>The site grew out of <a href="{AMAZON}">The Good Life Navigator: 2027 Field Guide</a>, written by Michael Phillips. Michael spent more than 24 years at AARP, working at the intersection of technology, innovation and the common good, and he is a frequent speaker on AI and how people adopt new technology.</p>
-<p>His mission is simple: help people spend less time on life's complexities and more time living the Good Life.</p>
-<p><a class="btn" href="/#organizations">Invite Michael to speak</a></p>
+<p>Good Life Navigator is an online publication about using AI and technology to get everyday things done with confidence, from spotting scams to planning a trip. Every guide, prompt and checklist on this site is free to read.</p>
+<h2>Masthead</h2>
+<div class="mast"><img src="/michael-phillips.jpg" alt="Michael Phillips" width="180" height="180"><div>
+<h3>Michael Phillips</h3><p class="role">Founder, Editor and Writer</p>
+<p>Michael writes and edits Good Life Navigator, and is the author of <a href="{AMAZON}">The Good Life Navigator: 2027 Field Guide</a>. He spent more than 24 years at AARP, working at the intersection of technology, innovation and the common good. He also writes about technology for Venture Inward magazine and is a frequent speaker on AI and how people adopt new technology.</p></div></div>
+<p><b>Publisher:</b> Goodlife Navigator, LLC, Maryland</p>
+<h2>What we cover</h2>
+<ul><li><a href="/ai/">AI and everyday tech</a>: choosing AI tools, writing better prompts and fixing common technology problems.</li>
+<li><a href="/tasks/prevent-online-scams/">Scams and online safety</a>: how to spot a scam and protect your accounts.</li>
+<li><a href="/home/">Technology at home</a>: making a home safer, easier to use and <a href="/tasks/improve-my-home-security/">more secure</a>.</li>
+<li><a href="/health/">Health and accessibility</a>: preparing for appointments, hearing, and <a href="/tasks/use-accessibility-features-on-my-phone-and-tv/">accessibility features on phones and TVs</a>.</li>
+<li><a href="/money/">Money</a>, <a href="/travel/">travel</a>, <a href="/legacy/">family stories</a> and <a href="/purpose/">purpose</a>: practical ways AI can help.</li></ul>
+<h2>How we work</h2>
+<p>We write in plain language and put the steps first. Our guides grew out of the 2027 Field Guide. AI tools helped research and draft parts of the book, and Michael reviewed and edited all of it.</p>
+<p>The mission is simple: help people spend less time on life's complexities and more time living the Good Life.</p>
+<p><a class="btn" href="/">Browse all {len(TASKS)} guides</a></p>
+<p>To reach Michael or invite him to speak, <a href="/#organizations">send us a note</a>.</p>
 <p class="small">Good Life Navigator is not affiliated with or endorsed by AARP.</p></div>''')
     for path, h, p in [('/thanks/', 'You are on the list.', 'Check your inbox for your free guide. You can also <a href="/5-ai-prompts-everyone-should-try.pdf">download 5 AI Prompts Everyone Should Try</a> right now.'),
                        ('/thanks-org/', 'Thank you. We will be in touch soon.', 'We usually reply within two business days.'),
