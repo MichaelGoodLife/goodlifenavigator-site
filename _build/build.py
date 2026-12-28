@@ -18,10 +18,13 @@ e = lambda s: html.escape(str(s), quote=True)
 
 # Home page rows. Change the chapter ids here to change what shows.
 ROWS = [
-    ('Popular this week', 'What people are working on right now', ['ch7', 'ch9', 'ch24', 'ch37', 'ch33', 'ch11', 'ch23']),
+    ('A fresh start for the New Year', 'Small, doable steps for feeling good, saving money and making room for what matters', ['ch29', 'ch28', 'ch9', 'ch36', 'ch17', 'ch38', 'ch35']),
     ('New to AI? Start here', 'Four short tasks that make everything else easier', ['ch1', 'ch2', 'ch3', 'ch6']),
-    ('For the holidays', 'Gifts, gatherings and family time', ['ch24', 'ch37', 'ch10', 'ch36', 'ch34', 'ch33']),
+    ('Get organized for the year ahead', 'Set things up once and enjoy an easier year', ['ch26', 'ch8', 'ch25', 'ch11', 'ch10']),
+    ('Popular this week', 'What people are working on right now', ['ch7', 'ch9', 'ch24', 'ch37', 'ch33', 'ch11', 'ch23']),
 ]
+# Order of the topic rows on the home page only. The menu keeps the order in tasks.json.
+HOME_TOPICS = ['health', 'money', 'home', 'purpose', 'ai', 'safety', 'legacy', 'travel']
 MOSAIC = ['ch7', 'ch37', 'ch12', 'ch33', 'ch28', 'ch24', 'ch10', 'ch15', 'ch30', 'ch1', 'ch38', 'ch9', 'ch25', 'ch14', 'ch39', 'ch19']
 
 
@@ -124,6 +127,7 @@ def write(path, content):
 
 
 def home():
+    assert sorted(HOME_TOPICS) == sorted(C), 'HOME_TOPICS must list every topic once'
     _rid[0] = 0
     nprompts = sum(len(t['prompts']) for t in TASKS)
     intro = f'''<section class="intro pad" id="how"><div class="intro-in one"><div>
@@ -133,7 +137,7 @@ def home():
 <p class="why">Life keeps getting more complicated. You don't have to figure it out alone. <b>You drive. AI navigates.</b></p></div>
 </div></div></section>'''
     rows = ''.join(row(h, p, [tile(T[i]) for i in ids]) for h, p, ids in ROWS)
-    rows += ''.join(row(c['name'], '', [tile(t) for t in TASKS if t['cat'] == c['id']], f'/{c["id"]}/') for c in CATS)
+    rows += ''.join(row(c['name'], '', [tile(t) for t in TASKS if t['cat'] == c['id']], f'/{c["id"]}/') for c in (C[i] for i in HOME_TOPICS))
     rows += '<section class="breathe pad"><div><p>AI and tech can sometimes be frustrating for everyone. Don\'t let it steal your joy.</p><p>Take a breath and step away. It can be a lot.</p></div></section>'
     index = [{'hay': ' '.join([t['t'], t['job'], C[t['cat']]['name'], t.get('dyk', '')] + t['check'] + t.get('tips', []) + [p['name'] + ' ' + p['text'] for p in t['prompts']]).lower(), 'html': tile(t)} for t in TASKS]
     body = (intro + f'<div id="results" hidden></div><div id="rows"><div id="sections">{rows}</div></div>'
